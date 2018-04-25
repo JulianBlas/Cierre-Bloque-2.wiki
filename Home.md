@@ -6,4 +6,5 @@ Sirven para que hoy en dia tu sistema ,pueda ser regularmente rapido ya que ning
 *_Identificadores_:* Este tipo de programas se dedican a identificar programas maliciosos específicos que pueden llegar a infectar el sistema. Los identificadores exploran el sistema buscando secuencias o cadenas (como una manera de identificación del programa malicioso), esto para poder detectarlos y eliminarlos.
 *_Descontaminadores_:* Como su nombre lo indica, estos programas buscan eliminar los programas maliciosos de un equipo de cómputo que ya ha sido infectado, y regresar al sistema operativo a su estado original.
 
+![](https://blogcortez.files.wordpress.com/2015/06/los-5-antivirus-mas-usados.jpg)
 
