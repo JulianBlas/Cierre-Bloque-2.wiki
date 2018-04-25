@@ -1,3 +1,4 @@
 Ofrece protección en tiempo real contra ataques de virus, protección en unidades de CDs y memorias USB, permite la conexión remota a Internet en caso de que el servidor de actualizaciones local no se encuentre disponible, entre otras muchas.
 Además, no solo detecta virus y programas maliciosos, sino que también podemos elegir otros tipos de aplicaciones o amenazas que buscar a la hora de realizar escaneos. Nos proporciona protección contra virus desconocidos hasta el momento, gusanos, troyanos, rastreadores de llamadas, spyware y adware entre otros. Para realizar una búsqueda simplemente tendremos que seleccionar de una lista de opciones la que queramos, dándole a click derecho y “Start Scan”. Con QuickRemoval eliminaremos los virus con solo pulsar un botón.
+
 ![](https://www.testberichte.de/imgs/p_imgs/Avira+Free+Antivirus+14-760742.gif)
